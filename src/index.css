@@ -1,0 +1,74 @@
+:root {
+  --text: #5f6679;
+  --text-h: #121623;
+  --bg: #f8f5ff;
+  --border: rgba(110, 87, 255, 0.16);
+  --code-bg: rgba(110, 87, 255, 0.08);
+  --accent: #6e57ff;
+  --accent-bg: rgba(110, 87, 255, 0.12);
+  --accent-border: rgba(110, 87, 255, 0.38);
+  --social-bg: rgba(255, 255, 255, 0.7);
+  --shadow:
+    rgba(49, 28, 112, 0.12) 0 12px 28px -10px, rgba(49, 28, 112, 0.08) 0 4px 10px -6px;
+
+  --font: "Inter", "Segoe UI", system-ui, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  font: 16px/1.5 var(--font);
+  letter-spacing: 0;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font);
+  background: var(--bg);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font);
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: clamp(2rem, 4.4vw, 3.5rem);
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
